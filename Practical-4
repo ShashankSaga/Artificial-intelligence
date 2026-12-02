@@ -7,7 +7,7 @@ EMPTY = " "
 
 
 def print_board(board: List[str]) -> None:
-    """Display the 3x3 Tic-Tac-Toe board with cell indices (0-8) as a reference."""
+    """Display the 3x3 Tic-Tac-Toe board with cell indices (0-8) as a reference.""" 
     print()
     for r in range(3):
         row_cells = []
