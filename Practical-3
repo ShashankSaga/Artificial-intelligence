@@ -16,7 +16,7 @@ def manhattan_distance(state: Tuple[int, ...]) -> int:
     """Admissible & consistent heuristic h2: sum of Manhattan distances of tiles to goal."""
     total = 0
     for idx, tile in enumerate(state):
-        if tile != 0:
+        if tile != 0: 
             r, c = idx // 3, idx % 3
             goal_r, goal_c = GOAL_POSITIONS[tile]
             total += abs(r - goal_r) + abs(c - goal_c)
