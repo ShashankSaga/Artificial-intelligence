@@ -4,7 +4,7 @@ This repository contains the implementation of Artificial Intelligence practical
 
 ## Student Details
 
-- **Name:** Shashank Reddy Karrri
+- **Name:** Shashank Reddy Karri
 - **University:** Marwadi University
 - **Department:** Computer Science and Engineering
 - **Subject:** Artificial Intelligence
@@ -13,6 +13,8 @@ This repository contains the implementation of Artificial Intelligence practical
 
 | No. | Experiment Name |
 |---|---|
+| 01 | Set Up Python Environment for AI and Implement a Simple Reflex or Goal-Based Agent |
+| 02 | Implement Breadth-First Search, Depth-First Search and Uniform Cost Search on a Graph |
 | 03 | A* Search Algorithm for 8-Puzzle Problem |
 | 04 | Tic-Tac-Toe Game using AI Algorithms |
 | 05 | Forward Chaining Expert System for Diagnosis |
@@ -37,6 +39,8 @@ This repository contains the implementation of Artificial Intelligence practical
 ```text
 AI-Practicals/
 │
+├── Practical 1.py
+├── Practical 2.py
 ├── Practical 3.py
 ├── Practical 4.py
 ├── practical 5.py
@@ -59,7 +63,7 @@ AI-Practicals/
 4. Execute the program using Python.
 
 ```bash
-python "Practical 3.py"
+python "Practical 1.py"
 ```
 
 ## Learning Objectives
@@ -69,13 +73,14 @@ python "Practical 3.py"
 - Explore knowledge representation and reasoning.
 - Understand constraint satisfaction problems.
 - Implement machine learning and decision-making techniques.
+- Develop problem-solving skills through practical implementation.
 
 ## Author
 
-**Shashank reddy**  
+**Shashank Reddy Karri**  
 B.Tech Computer Science and Engineering  
 Marwadi University
 
 ---
 
-*Created for academic practical learning and submission purposes.*
+*Created for academic learning and practical submission purposes.*
